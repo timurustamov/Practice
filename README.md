@@ -45,3 +45,8 @@ git pull origin master - bu guruh bilan Loyiha qilinyatganda shunda Developerlar
 - etc
 
 
+Demak shu narsa Aniq bo'diki "Git Version Control" Bu biz ko'dlarimizda qiladigan O'zgarishlarni qayd etib boruvchi Bir Muhim dastur, Biz ko'dlarimizni o'chirib yuboradigan bo'lsak Bexosdan yoki shunday Vaziyat bo'ldiki Ko'dlarimizda Katta bir qiyin bir Chalg'ish paydo bo'ldi shunda Biz Nima qilishni bila olmay Barcha ko'dlarimizni O'chirishimizga To'g'ri kelb qoldi, endi shunday paytda Bizda Git borligi sabab Ko'dlarni yana qayta Yozib chiqishimiz Shart bo'lmaydi, Git o'zi bizga Commit qilganligimiz Sabab Ko'dlarimiznin g Versiyalarini saqlab boradi, har bir qilingan o'zgarishlarni, har bir o'chiriligan Ko'dni qayd etib boradi.
+
+
+
+
