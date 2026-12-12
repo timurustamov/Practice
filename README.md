@@ -33,3 +33,15 @@ git pull origin master - bu guruh bilan Loyiha qilinyatganda shunda Developerlar
 ```
 
 
+## PYTHON FOUNDATION:
+
+- Primitive Variables
+- Function
+- Object
+- Class
+- Class deep dive 
+- Operation and Conditions
+- Loops
+- etc
+
+
